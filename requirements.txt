@@ -1,0 +1,7 @@
+sentence-transformers
+numpy
+pandas
+pytest
+scikit-learn
+pydantic
+google-cloud-aiplatform
